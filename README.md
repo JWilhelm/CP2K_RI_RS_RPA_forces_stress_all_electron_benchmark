@@ -65,7 +65,17 @@ Example, Li₂ (bcc) all-electron at 1000 K:
 
 The pressure from the analytic stress tensor of the production check is compared with −dE/dV from the RPA total energies of `e_scan_Li/` at a = 3.40-3.48 Å.
 
-The RPA energies at a = 3.40, 3.42, 3.46 and 3.48 Å are being computed; the comparison will be added here.
+RPA total energies of the primitive cell (same input, RI-RS grid of a = 3.44 Å, energy-only runs):
+
+| a (Å) | E (Ha) |
+|---|---|
+| 3.40 | −7.5932202959 |
+| 3.42 | −7.5932373349 |
+| 3.44 | −7.5932341631 |
+| 3.46 | −7.5932112782 |
+| 3.48 | −7.5931694437 |
+
+A polynomial fit of E(V) of degree 3 (degree 4) gives p = −dE/dV = −1612.9 bar (−1612.8 bar) at a = 3.44 Å. One third of the trace of the analytic stress tensor is −1613.2 bar, so the two agree to 0.3 bar.
 
 ## How to rerun the scripts
 
